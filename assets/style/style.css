@@ -81,7 +81,7 @@ form input:focus {
     border: none;
     font-size: 1rem;
     font-weight: 600;
-    background: #1877f2;
+    background: #515965;
     border-radius: 6px;
     color: #fff;
     cursor: pointer;
@@ -89,7 +89,7 @@ form input:focus {
 }
 
 .login-link .login-btn:hover {
-    background: #0d65d9; 
+    background: #414c5a; 
 }
 form a {
     text-decoration: none;
